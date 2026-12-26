@@ -1,16 +1,16 @@
 === Runway Viz Report ===
-Generated: 2026-12-25 22:40 UTC
+Generated: 2026-12-26 02:51 UTC
 
-VGHS: ALERT [Source: NOAA, Time: 2026-12-25T22:40:50.578796]
-LOW VISIBILITY: 1.2 miles (limit 5)
-   Wind: 0 kts | Vis: 1.2 mi
-   Temp: 17°C | Dew: 15°C
-   QNH: 1016 hPa
-   Raw: METAR VGHS 252230Z 00000KT 2000 BR SCT012 17/15 Q1016 NOSIG...
+VGHS: ALERT [Source: NOAA, Time: 2026-12-26T02:51:05.486307]
+LOW VISIBILITY: 0.8 miles (limit 5)
+   Wind: 0 kts | Vis: 0.8 mi
+   Temp: 14°C | Dew: 16°C
+   QNH: 1019 hPa
+   Raw: METAR VGHS 260230Z 00000KT 1300 R14/1600N BR FEW100 21/17 Q1019 BECMG 1500 BR...
 
-VGEG: ALERT [Source: NOAA, Time: 2026-12-25T22:40:50.766099]
-LOW VISIBILITY: 2.2 miles (limit 5)
-   Wind: 3 kts 60° | Vis: 2.2 mi
-   Temp: 19°C | Dew: 18°C
+VGEG: ALERT [Source: NOAA, Time: 2026-12-26T02:51:05.694683]
+LOW VISIBILITY: 0.2 miles (limit 5)
+   Wind: 3 kts 60° | Vis: 0.2 mi
+   Temp: 18°C | Dew: 16°C
    QNH: 1017 hPa
-   Raw: METAR VGEG 251700Z 06003KT 3500 HZ FEW016 19/18 Q1017 NOSIG...
+   Raw: METAR VGEG 260200Z 06003KT 0400 FG SCT016 18/16 Q1017 NOSIG...
